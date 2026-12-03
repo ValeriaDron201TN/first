@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="uk">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Заняття 10 — Grid Layout</title>
+   <style>
+      * {
+         box-sizing: border-box;
+         margin: 0;
+         padding: 0;
+      }
+      html, body {
+         height: 100%;
+         background-color: #F5EEF8;
+      }
+      .wrapper {
+         display: grid;
+         min-height: 100vh;
+         gap: 3px;
+         padding: 3px;
+         grid-template-columns: repeat(4, 1fr);
+         grid-template-rows: 1.4fr 1fr 1.2fr 0.8fr;
+         grid-template-areas:
+            "b1 b1 b1 b2"
+            "b3 b4 b5 b2"
+            "b6 b6 b5 b2"
+            "b7 b7 b7 b7";
+      }
+      .box {
+         border: 1px solid #E5E7E9;
+         min-height: 70px;
+      }
+      .b1 { grid-area: b1; background-color: #5B9BD5; }
+      .b2 { grid-area: b2; background-color: #707B7C; }
+      .b3 { grid-area: b3; background-color: #5DADE2; }
+      .b4 { grid-area: b4; background-color: #EC7063; }
+      .b5 { grid-area: b5; background-color: #F4D03F; }
+      .b6 { grid-area: b6; background-color: #2E8B57; }
+      .b7 { grid-area: b7; background-color: #C05600; }
+
+      /* >= 1200px */
+      @media (min-width: 1200px) {
+         .wrapper {
+            grid-template-columns: repeat(4, 1fr);
+         }
+      }
+
+      /* 950px .. 1199px */
+      @media (max-width: 1199px) and (min-width: 950px) {
+         .wrapper {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto;
+            grid-template-areas:
+               "b1 b1 b2"
+               "b3 b4 b2"
+               "b6 b5 b2"
+               "b7 b7 b7";
+         }
+      }
+
+      /* 750px .. 949px */
+      @media (max-width: 949px) and (min-width: 750px) {
+         .wrapper {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: auto;
+            grid-template-areas:
+               "b1 b2"
+               "b3 b4"
+               "b6 b5"
+               "b7 b7";
+         }
+      }
+
+      /* 500px .. 749px */
+      @media (max-width: 749px) and (min-width: 500px) {
+         .wrapper {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: auto;
+            grid-template-areas:
+               "b1 b1"
+               "b3 b4"
+               "b6 b5"
+               "b2 b2"
+               "b7 b7";
+         }
+      }
+
+      /* < 500px */
+      @media (max-width: 499px) {
+         .wrapper {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            grid-template-areas:
+               "b1"
+               "b3"
+               "b4"
+               "b6"
+               "b5"
+               "b2"
+               "b7";
+         }
+      }
+   </style>
+</head>
+<body>
+   <div class="wrapper">
+      <div class="box b1"></div>
+      <div class="box b2"></div>
+      <div class="box b3"></div>
+      <div class="box b4"></div>
+      <div class="box b5"></div>
+      <div class="box b6"></div>
+      <div class="box b7"></div>
+   </div>
+</body>
+</html>

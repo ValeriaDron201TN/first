@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="uk">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Заняття 10 — Float Layout</title>
+   <style>
+      * {
+         box-sizing: border-box;
+         margin: 0;
+         padding: 0;
+      }
+      html, body {
+         height: 100%;
+         background-color: #F5EEF8;
+      }
+      .wrapper {
+         min-height: 100vh;
+         padding: 3px;
+      }
+      .clearfix::after {
+         content: "";
+         display: block;
+         clear: both;
+      }
+      .box {
+         border: 1px solid #E5E7E9;
+         margin: 3px;
+      }
+
+      /* Десктоп (>= 1200px) */
+      .left-main {
+         float: left;
+         width: 75%;
+      }
+      .right-col {
+         float: left;
+         width: 25%;
+      }
+      .b1 {
+         background-color: #5B9BD5;
+         width: calc(100% - 6px);
+         height: calc(30vh - 6px);
+      }
+      .left-sub {
+         float: left;
+         width: 66.6666%;
+      }
+      .yellow-col {
+         float: left;
+         width: 33.3333%;
+      }
+      .b3, .b4 {
+         float: left;
+         width: calc(50% - 6px);
+         height: calc(23vh - 6px);
+      }
+      .b3 { background-color: #5DADE2; }
+      .b4 { background-color: #EC7063; }
+      .b6 {
+         background-color: #2E8B57;
+         width: calc(100% - 6px);
+         height: calc(30vh - 6px);
+         clear: both;
+      }
+      .b5 {
+         background-color: #F4D03F;
+         width: calc(100% - 6px);
+         height: calc(53vh - 6px);
+      }
+      .b2 {
+         background-color: #707B7C;
+         width: calc(100% - 6px);
+         height: calc(83vh - 6px);
+      }
+      .b7 {
+         background-color: #C05600;
+         width: calc(100% - 6px);
+         height: calc(17vh - 12px);
+         clear: both;
+      }
+
+      /* 950px .. 1199px */
+      @media (max-width: 1199px) and (min-width: 950px) {
+         .left-main { width: 70%; }
+         .right-col { width: 30%; }
+      }
+
+      /* 750px .. 949px */
+      @media (max-width: 949px) and (min-width: 750px) {
+         .left-main, .right-col {
+            float: none;
+            width: 100%;
+         }
+         .b2 { height: 120px; }
+      }
+
+      /* 500px .. 749px */
+      @media (max-width: 749px) and (min-width: 500px) {
+         .left-main, .right-col, .left-sub, .yellow-col {
+            float: none;
+            width: 100%;
+         }
+         .b5 { height: 130px; }
+         .b2 { height: 110px; }
+      }
+
+      /* < 500px */
+      @media (max-width: 499px) {
+         .left-main, .right-col, .left-sub, .yellow-col, .b3, .b4 {
+            float: none;
+            width: 100%;
+         }
+         .b3, .b4 { width: calc(100% - 6px); }
+         .b1, .b2, .b3, .b4, .b5, .b6, .b7 {
+            height: 75px;
+         }
+      }
+   </style>
+</head>
+<body>
+   <div class="wrapper clearfix">
+      <div class="top-section clearfix">
+         <div class="left-main clearfix">
+            <div class="box b1"></div>
+            <div class="clearfix">
+               <div class="left-sub clearfix">
+                  <div class="clearfix">
+                     <div class="box b3"></div>
+                     <div class="box b4"></div>
+                  </div>
+                  <div class="box b6"></div>
+               </div>
+               <div class="yellow-col clearfix">
+                  <div class="box b5"></div>
+               </div>
+            </div>
+         </div>
+         <div class="right-col clearfix">
+            <div class="box b2"></div>
+         </div>
+      </div>
+      <div class="box b7"></div>
+   </div>
+</body>
+</html>
