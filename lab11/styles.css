@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5EEF8;
+  background-image: url("images/bg.png");
+  background-repeat: repeat;
+  color: #241B2F;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 30px 15px;
+}
+
+/* Головна картка-контейнер для єдиного оформлення */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid #D7BDE2;
+  border-radius: 16px;
+  padding: 32px 40px;
+  box-shadow: 0 8px 24px rgba(91, 44, 111, 0.08);
+}
+
+/* Заголовок 1-го рівня (вимоги лаби: жирний, нормальний стиль, по центру) */
+h1 {
+  font-weight: bold;
+  font-style: normal;
+  text-align: center;
+  color: #5B2C6F;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+/* Навігаційне меню */
+.nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+  border-bottom: 2px solid #EBDEF0;
+}
+
+.nav a {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #F4ECF7;
+  border: 1px solid #D2B4DE;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+/* Оформлення невідвіданих, відвіданих, наведених та активних посилань */
+a:link {
+  color: #1E8449;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #6C3483;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #FFFFFF;
+  background-color: #8E44AD;
+  border-color: #8E44AD;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #F9E79F;
+  background-color: #4A235A;
+  text-decoration: underline;
+}
+
+/* Оформлення абзаців (вимоги лаби: курсив, по ширині, червоний рядок, відступи з боків) */
+p {
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: justify;
+  text-indent: 36px;
+  margin-left: 4%;
+  margin-right: 4%;
+  margin-bottom: 18px;
+}
+
+/* Зображення в тексті */
+.content-img {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #C39BD3;
+  border-radius: 12px;
+  padding: 4px;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.img-right {
+  float: right;
+  margin: 6px 4% 16px 24px;
+}
+
+.img-left {
+  float: left;
+  margin: 6px 24px 16px 4%;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Підвал сторінки */
+.footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #EBDEF0;
+  text-align: center;
+  font-size: 13px;
+  color: #7D668A;
+}
+
+.footer a:hover {
+  background-color: transparent;
+  color: #C0392B;
+}
