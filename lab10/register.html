@@ -9,3 +9,163 @@
 Пароль
 
 Підтвердження паролю
+
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація користувача</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #F5EEF8;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: #1E88E5;
+      color: #fff;
+      padding: 14px 28px;
+      border-bottom: 2px solid #E53935;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .blog-title { font-size: 20px; font-weight: bold; }
+    header .author { font-size: 13px; opacity: 0.95; }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 14px;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 15px;
+    }
+    .reg-card {
+      width: 100%;
+      max-width: 360px;
+      background: #fff;
+      border: 1px solid #D5B8E2;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    .reg-header {
+      background-color: #1E88E5;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .reg-body {
+      padding: 18px 22px 22px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #CCC;
+      border-radius: 3px;
+      font-size: 14px;
+    }
+    .actions {
+      text-align: right;
+      margin-top: 10px;
+    }
+    .actions button {
+      padding: 8px 16px;
+      background-color: #EFEFEF;
+      border: 1px solid #999;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    footer {
+      background-color: #263238;
+      color: #CFD8DC;
+      text-align: center;
+      padding: 10px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="blog-title">Мій особистий блог</div>
+      <div class="author">Дрон Валерія</div>
+    </div>
+    <nav>
+      <a href="DronLab10-grid.htm">Головна</a>
+      <a href="register.html">Реєстрація</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="reg-card">
+      <div class="reg-header">Реєстрація користувача</div>
+      <form class="reg-body" action="#" method="post">
+        <div class="field">
+          <label for="surname">Прізвище</label>
+          <input id="surname" name="surname" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="firstname">Ім'я</label>
+          <input id="firstname" name="firstname" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="login">Логін</label>
+          <input id="login" name="login" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="group">Навчальна група</label>
+          <select id="group" name="group">
+            <option value="201-ТН">201-ТН</option>
+            <option value="202-ТН">202-ТН</option>
+            <option value="281">281</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="password">Пароль</label>
+          <input id="password" name="password" type="password" required>
+        </div>
+
+        <div class="field">
+          <label for="password_confirm">Підтвердження паролю</label>
+          <input id="password_confirm" name="password_confirm" type="password" required>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Зареєструватись</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; Всі права захищені.
+  </footer>
+</body>
+</html>
