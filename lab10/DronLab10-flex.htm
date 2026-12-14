@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uk">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Заняття 10 — Flexbox Layout</title>
+   <style>
+      * {
+         box-sizing: border-box;
+         margin: 0;
+         padding: 0;
+      }
+      html, body {
+         height: 100%;
+         background-color: #F5EEF8;
+      }
+      .wrapper {
+         display: flex;
+         flex-direction: column;
+         min-height: 100vh;
+         padding: 3px;
+         gap: 3px;
+      }
+      .top-main {
+         display: flex;
+         flex: 1;
+         gap: 3px;
+      }
+      .left-col {
+         display: flex;
+         flex-direction: column;
+         flex: 3;
+         gap: 3px;
+      }
+      .middle-area {
+         display: flex;
+         flex: 2.2;
+         gap: 3px;
+      }
+      .sub-stack {
+         display: flex;
+         flex-direction: column;
+         flex: 2;
+         gap: 3px;
+      }
+      .sub-pair {
+         display: flex;
+         flex: 1;
+         gap: 3px;
+      }
+      .box {
+         border: 1px solid #E5E7E9;
+         min-height: 70px;
+         flex: 1;
+      }
+      .b1 { background-color: #5B9BD5; flex: 1.4; }
+      .b2 { background-color: #707B7C; flex: 1; }
+      .b3 { background-color: #5DADE2; }
+      .b4 { background-color: #EC7063; }
+      .b5 { background-color: #F4D03F; flex: 1; }
+      .b6 { background-color: #2E8B57; flex: 1.2; }
+      .b7 { background-color: #C05600; min-height: 75px; flex: 0 0 auto; }
+
+      /* >= 950px .. 1199px */
+      @media (max-width: 1199px) and (min-width: 950px) {
+         .left-col { flex: 2; }
+         .b2 { flex: 0.8; }
+      }
+
+      /* 750px .. 949px */
+      @media (max-width: 949px) and (min-width: 750px) {
+         .top-main { flex-direction: column; }
+         .b2 { min-height: 90px; flex: 0 0 auto; }
+      }
+
+      /* 500px .. 749px */
+      @media (max-width: 749px) and (min-width: 500px) {
+         .top-main { flex-direction: column; }
+         .sub-pair { flex-direction: column; }
+         .b2 { min-height: 80px; flex: 0 0 auto; }
+      }
+
+      /* < 500px */
+      @media (max-width: 499px) {
+         .top-main,
+         .middle-area,
+         .sub-pair {
+            flex-direction: column;
+         }
+         .b1, .b2, .b3, .b4, .b5, .b6, .b7 {
+            flex: 0 0 auto;
+            min-height: 65px;
+         }
+      }
+   </style>
+</head>
+<body>
+   <div class="wrapper">
+      <div class="top-main">
+         <div class="left-col">
+            <div class="box b1"></div>
+            <div class="middle-area">
+               <div class="sub-stack">
+                  <div class="sub-pair">
+                     <div class="box b3"></div>
+                     <div class="box b4"></div>
+                  </div>
+                  <div class="box b6"></div>
+               </div>
+               <div class="box b5"></div>
+            </div>
+         </div>
+         <div class="box b2"></div>
+      </div>
+      <div class="box b7"></div>
+   </div>
+</body>
+</html>

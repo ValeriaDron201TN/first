@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <title>Лабораторна робота №7 — Завдання 2</title>
+</head>
+<body bgcolor="#F5EEF8" text="#2C3E50">
+
+   <h2 align="center"><font face="Verdana" color="#6C3483">Завдання 2. Форма з усіма елементами керування HTML</font></h2>
+   <hr color="#D7BDE2" size="2" width="80%">
+
+   <center>
+      <form action="accepted.html" method="get" target="_blank">
+         <table border="0" cellpadding="6" cellspacing="0">
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Ім'я та прізвище (text):</b></font></td>
+               <td><input type="text" name="fullname" value="" size="35" maxlength="50"></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Пароль (password):</b></font></td>
+               <td><input type="password" name="userpass" size="25" maxlength="16"></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Стать (radio):</b></font></td>
+               <td>
+                  <font face="Verdana" size="3">
+                     <input type="radio" name="gender" value="female" checked>Жіноча
+                     <input type="radio" name="gender" value="male">Чоловіча
+                  </font>
+               </td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Навички (checkbox):</b></font></td>
+               <td>
+                  <font face="Verdana" size="3">
+                     <input type="checkbox" name="skill_html" value="HTML" checked>HTML<br>
+                     <input type="checkbox" name="skill_js" value="JavaScript">JavaScript<br>
+                     <input type="checkbox" name="skill_sql" value="SQL">SQL<br>
+                     <input type="checkbox" name="skill_cad" value="CAD">CAD-моделювання
+                  </font>
+               </td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>День тижня (select):</b></font></td>
+               <td>
+                  <select name="day" size="1">
+                     <option value="mon" selected>Понеділок</option>
+                     <option value="tue">Вівторок</option>
+                     <option value="wed">Середа</option>
+                     <option value="thu">Четвер</option>
+                     <option value="fri">П'ятниця</option>
+                     <option value="sat">Субота</option>
+                     <option value="sun">Неділя</option>
+                  </select>
+               </td>
+            </tr>
+            <tr>
+               <td align="right" valign="top"><font face="Verdana" size="3"><b>Коментар або адреса (textarea):</b></font></td>
+               <td><textarea name="notes" rows="4" cols="42" wrap="soft"></textarea></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Прикріпити файл (file):</b></font></td>
+               <td><input type="file" name="attachment" size="32" accept=".txt,.pdf,.jpg,.png,.zip"></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Дія (button):</b></font></td>
+               <td>
+                  <input type="button" value="Показати дату й час" onclick="alert(new Date().toLocaleString('uk-UA'));">
+               </td>
+            </tr>
+            <tr>
+               <td colspan="2" align="center">
+                  <br>
+                  <input type="submit" value="Відправити дані">
+                  <input type="reset" value="Скасувати ввід">
+               </td>
+            </tr>
+         </table>
+      </form>
+   </center>
+
+</body>
+</html>

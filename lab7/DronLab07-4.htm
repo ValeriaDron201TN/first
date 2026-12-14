@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <title>Лабораторна робота №7 — Завдання 4 (Замовлення товару)</title>
+</head>
+<body bgcolor="#F5EEF8" text="#2C3E50">
+
+   <h2 align="center"><font face="Verdana" color="#6C3483">Завдання 4. Форма для заповнення замовлення на товар</font></h2>
+   <hr color="#D7BDE2" size="2" width="80%">
+   <br>
+
+   <center>
+      <form action="accepted.html" method="get" target="_blank">
+         <table border="1" cellpadding="7" cellspacing="2" bgcolor="#FDFEFE" width="680">
+            <tr>
+               <td colspan="2" align="center" bgcolor="#EBDEF0">
+                  <font face="Verdana" size="4" color="#6C3483"><b>Оформлення замовлення</b></font>
+               </td>
+            </tr>
+            <tr>
+               <td align="right" width="290"><font face="Verdana" size="3"><b>Номер банківського рахунку:</b></font></td>
+               <td><input type="text" name="bank_account" size="38" maxlength="34" placeholder="UA000000000000000000000000000"></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Особистий номер користувача:</b></font></td>
+               <td><input type="text" name="user_id" size="38" maxlength="20"></td>
+            </tr>
+            <tr>
+               <td align="right" valign="top"><font face="Verdana" size="3"><b>Список товарів (можна обрати кілька):</b></font></td>
+               <td>
+                  <font face="Verdana" size="2">Утримуйте Ctrl (або Cmd), щоб вибрати кілька позицій</font><br>
+                  <select name="products" size="5" multiple>
+                     <option value="laptop" selected>Ноутбук</option>
+                     <option value="keyboard">Бездротова клавіатура</option>
+                     <option value="mouse">Оптична миша</option>
+                     <option value="monitor">Монітор 24"</option>
+                     <option value="headphones">Навушники з мікрофоном</option>
+                     <option value="usb_hub">USB-хаб</option>
+                  </select>
+               </td>
+            </tr>
+            <tr>
+               <td align="right" valign="top"><font face="Verdana" size="3"><b>Коментарі до замовлення:</b></font></td>
+               <td><textarea name="comments" rows="4" cols="42" wrap="soft"></textarea></td>
+            </tr>
+            <tr>
+               <td align="right"><font face="Verdana" size="3"><b>Вид оплати:</b></font></td>
+               <td>
+                  <font face="Verdana" size="3">
+                     <input type="radio" name="payment_type" value="cash" checked>Готівковий розрахунок<br>
+                     <input type="radio" name="payment_type" value="cashless">Безготівковий розрахунок
+                  </font>
+               </td>
+            </tr>
+            <tr>
+               <td align="right" valign="top"><font face="Verdana" size="3"><b>Додаткова інформація у відповіді:</b></font></td>
+               <td>
+                  <font face="Verdana" size="3">
+                     <input type="checkbox" name="info_balance" value="yes">Дані про залишки на рахунку<br>
+                     <input type="checkbox" name="info_payments" value="yes">Список останніх виплат по рахунку
+                  </font>
+               </td>
+            </tr>
+            <tr>
+               <td colspan="2" align="center" bgcolor="#F5EEF8">
+                  <input type="submit" value="Оформити замовлення">
+                  <input type="reset" value="Очистити форму">
+               </td>
+            </tr>
+         </table>
+      </form>
+   </center>
+
+</body>
+</html>
